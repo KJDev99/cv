@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($g = \\(Get-Command git -ErrorAction SilentlyContinue\\); if \\($g\\) { git --version } else { \"git yoq\" }; $gh = \\(Get-Command gh -ErrorAction SilentlyContinue\\); if \\($gh\\) { gh --version } else { \"gh yoq\" })",
+      "PowerShell(\"user.name: \" + \\(git config --global user.name\\); \"user.email: \" + \\(git config --global user.email\\))"
+    ]
+  }
+}

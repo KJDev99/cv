@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jamshid — CV</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; background: #1e1e2e; color: #fff; height: 100vh; display: flex; flex-direction: column; }
+    header { padding: 14px 20px; background: #11111b; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    header h1 { font-size: 18px; font-weight: 600; }
+    a.btn { background: #89b4fa; color: #11111b; text-decoration: none; padding: 8px 16px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+    a.btn:hover { background: #74a0f0; }
+    .viewer { flex: 1; }
+    .viewer embed, .viewer iframe { width: 100%; height: 100%; border: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jamshid — Resume / CV</h1>
+    <a class="btn" href="CV.pdf" download>PDF yuklab olish</a>
+  </header>
+  <div class="viewer">
+    <embed src="CV.pdf" type="application/pdf" />
+  </div>
+</body>
+</html>
